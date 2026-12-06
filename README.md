@@ -12,6 +12,8 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)]()
 [![Tests](https://img.shields.io/badge/tests-46%20passed-brightgreen)]()
 
+> 📄 完整项目报告（业务背景 / 关键决策 / 问题记录 / 验收结果）：[`docs/project_report.md`](docs/project_report.md)
+
 ---
 
 ## 1. 业务背景与目标
