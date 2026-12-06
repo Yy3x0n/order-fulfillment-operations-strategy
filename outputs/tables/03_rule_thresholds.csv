@@ -1,0 +1,5 @@
+dimension_type,baseline_late_rate_pct,size_threshold_p75_orders,p1_p2_rate_threshold_pct
+商品品类,57.31,198.0,62.31
+市场-区域,57.31,3477.0,62.31
+市场×运输方式,57.31,3368.0,62.31
+运输方式,57.31,18600.0,62.31

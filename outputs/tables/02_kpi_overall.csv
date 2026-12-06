@@ -1,0 +1,2 @@
+total_orders,valid_orders,cancelled_orders,cancel_rate_pct,late_orders,late_rate_pct,on_time_rate_pct,avg_days_real,avg_days_scheduled,avg_late_days_when_late,avg_advance_days_when_early,max_days_real,net_sales,gross_sales,profit,profit_margin_pct,net_sales_per_valid_order
+65752.0,62897.0,2855.0,4.34,36048.0,57.31,42.69,3.502,2.936,1.618,0.847,6.0,33054402.38,36784735.01,3966902.97,12.0,525.53

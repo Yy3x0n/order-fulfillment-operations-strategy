@@ -1,0 +1,12 @@
+dimension,dim_value,order_cnt,late_orders,late_rate_pct,on_time_rate_pct,avg_days_real,avg_late_days,net_sales
+department_name,Fan Shop,24053,13801.0,57.38,42.62,3.51,1.61,14650773.0
+department_name,Apparel,23782,13573.0,57.07,42.93,3.5,1.63,11494191.0
+department_name,Golf,6186,3532.0,57.1,42.9,3.48,1.6,2503139.0
+department_name,Footwear,2324,1355.0,58.3,41.7,3.56,1.63,1150525.0
+department_name,Discs Shop,1943,1103.0,56.77,43.23,3.57,1.62,196911.0
+department_name,Outdoors,1402,793.0,56.56,43.44,3.48,1.61,453866.0
+department_name,Technology,1396,806.0,57.74,42.26,3.44,1.63,893687.0
+department_name,Fitness,602,364.0,60.47,39.53,3.5,1.66,163585.0
+department_name,Pet Shop,472,290.0,61.44,38.56,3.38,1.6,35835.0
+department_name,Book Shop,391,229.0,58.57,41.43,3.4,1.53,10904.0
+department_name,Health and Beauty ,346,202.0,58.38,41.62,3.47,1.51,91250.0

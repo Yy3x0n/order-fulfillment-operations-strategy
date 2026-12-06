@@ -1,0 +1,6 @@
+dimension,groups,min_rate,max_rate,spread_pp,median_rate
+shipping_mode,4,39.85,100.0,60.15,64.18
+category_name,50,32.5,80.0,47.5,57.76
+order_region,23,52.58,60.04,7.46,57.28
+order_month,37,55.04,59.86,4.82,57.37
+market,5,56.55,57.68,1.13,57.42

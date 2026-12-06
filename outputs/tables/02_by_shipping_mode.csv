@@ -1,0 +1,5 @@
+dimension,dim_value,order_cnt,late_orders,late_rate_pct,on_time_rate_pct,avg_days_real,avg_late_days,net_sales
+shipping_mode,Standard Class,37632,14995.0,39.85,60.15,3.99,1.5,18956374.0
+shipping_mode,Second Class,12256,9803.0,79.99,20.01,4.0,2.5,6160631.0
+shipping_mode,First Class,9602,9602.0,100.0,0.0,2.0,1.0,4860950.0
+shipping_mode,Same Day,3407,1648.0,48.37,51.63,0.48,1.0,1666711.0
