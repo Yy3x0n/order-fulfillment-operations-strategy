@@ -1,0 +1,117 @@
+column,value,count,share
+Type,DEBIT,69295,0.383865
+Type,TRANSFER,49883,0.276331
+Type,PAYMENT,41725,0.231139
+Type,CASH,19616,0.108664
+Order Status,COMPLETE,59491,0.329555
+Order Status,PENDING_PAYMENT,39832,0.220653
+Order Status,PROCESSING,21902,0.121328
+Order Status,PENDING,20227,0.112049
+Order Status,CLOSED,19616,0.108664
+Order Status,ON_HOLD,9804,0.05431
+Order Status,SUSPECTED_FRAUD,4062,0.022502
+Order Status,CANCELED,3692,0.020452
+Order Status,PAYMENT_REVIEW,1893,0.010486
+Delivery Status,Late delivery,98977,0.548291
+Delivery Status,Advance shipping,41592,0.230402
+Delivery Status,Shipping on time,32196,0.178352
+Delivery Status,Shipping canceled,7754,0.042954
+Shipping Mode,Standard Class,107752,0.596901
+Shipping Mode,Second Class,35216,0.195082
+Shipping Mode,First Class,27814,0.154078
+Shipping Mode,Same Day,9737,0.053939
+Market,LATAM,51594,0.285809
+Market,Europe,50252,0.278375
+Market,Pacific Asia,41260,0.228563
+Market,USCA,25799,0.142916
+Market,Africa,11614,0.064337
+Order Region,Central America,28341,0.156997
+Order Region,Western Europe,27109,0.150173
+Order Region,South America,14935,0.082734
+Order Region,Oceania,10148,0.056216
+Order Region,Northern Europe,9792,0.054244
+Order Region,Southeast Asia,9539,0.052842
+Order Region,Southern Europe,9431,0.052244
+Order Region,Caribbean,8318,0.046078
+Order Region,West of USA ,7993,0.044278
+Order Region,South Asia,7731,0.042827
+Order Region,Eastern Asia,7280,0.040328
+Order Region,East of USA,6915,0.038306
+Order Region,West Asia,6009,0.033287
+Order Region,US Center ,5887,0.032612
+Order Region,South of  USA ,4045,0.022408
+Order Region,Eastern Europe,3920,0.021715
+Order Region,West Africa,3696,0.020474
+Order Region,North Africa,3232,0.017904
+Order Region,East Africa,1852,0.010259
+Order Region,Central Africa,1677,0.00929
+Order Region,Southern Africa,1157,0.006409
+Order Region,Canada,959,0.005312
+Order Region,Central Asia,553,0.003063
+Department Name,Fan Shop,66861,0.370382
+Department Name,Apparel,48998,0.271428
+Department Name,Golf,33220,0.184025
+Department Name,Footwear,14525,0.080462
+Department Name,Outdoors,9686,0.053656
+Department Name,Fitness,2479,0.013733
+Department Name,Discs Shop,2026,0.011223
+Department Name,Technology,1465,0.008115
+Department Name,Pet Shop,492,0.002725
+Department Name,Book Shop,405,0.002244
+Department Name,Health and Beauty ,362,0.002005
+Category Name,Cleats,24551,0.136002
+Category Name,Men's Footwear,22246,0.123234
+Category Name,Women's Apparel,21035,0.116525
+Category Name,Indoor/Outdoor Games,19298,0.106903
+Category Name,Fishing,17325,0.095973
+Category Name,Water Sports,15540,0.086085
+Category Name,Camping & Hiking,13729,0.076053
+Category Name,Cardio Equipment,12487,0.069173
+Category Name,Shop By Sport,10984,0.060847
+Category Name,Electronics,3156,0.017483
+Category Name,Accessories,1780,0.00986
+Category Name,Golf Balls,1475,0.008171
+Category Name,Girls' Apparel,1201,0.006653
+Category Name,Golf Gloves,1070,0.005927
+Category Name,Trade-In,974,0.005396
+Category Name,Video Games,838,0.004642
+Category Name,Children's Clothing,652,0.003612
+Category Name,Women's Clothing,650,0.003601
+Category Name,Baseball & Softball,632,0.003501
+Category Name,Hockey,614,0.003401
+Category Name,Cameras ,592,0.003279
+Category Name,Toys,529,0.00293
+Category Name,Golf Shoes,524,0.002903
+Category Name,Pet Supplies,492,0.002725
+Category Name,Crafts,484,0.002681
+Category Name,Garden,484,0.002681
+Category Name,DVDs,483,0.002676
+Category Name,Computers,442,0.002448
+Category Name,Golf Apparel,441,0.002443
+Category Name,Hunting & Shooting,440,0.002437
+Category Name,Music,434,0.002404
+Category Name,Consumer Electronics,431,0.002388
+Category Name,Boxing & MMA,423,0.002343
+Category Name,Books ,405,0.002244
+Category Name,Kids' Golf Clubs,384,0.002127
+Category Name,Health and Beauty,362,0.002005
+Category Name,Sporting Goods,357,0.001978
+Category Name,Lacrosse,343,0.0019
+Category Name,Tennis & Racquet,328,0.001817
+Category Name,Fitness Accessories,309,0.001712
+Category Name,Men's Golf Clubs,283,0.001568
+Category Name,CDs ,271,0.001501
+Category Name,Men's Clothing,208,0.001152
+Category Name,Baby ,207,0.001147
+Category Name,Women's Golf Clubs,181,0.001003
+Category Name,Soccer,138,0.000764
+Category Name,Strength Training,111,0.000615
+Category Name,As Seen on  TV!,68,0.000377
+Category Name,Basketball,67,0.000371
+Category Name,Golf Bags & Carts,61,0.000338
+Customer Segment,Consumer,93504,0.517973
+Customer Segment,Corporate,54789,0.303508
+Customer Segment,Home Office,32226,0.178519
+Late_delivery_risk,1,98977,0.548291
+Late_delivery_risk,0,81542,0.451709
+Product Status,0,180519,1.0

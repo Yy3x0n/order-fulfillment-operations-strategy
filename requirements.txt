@@ -1,0 +1,13 @@
+# 核心分析依赖（不装 LLM 依赖也能跑完指标与看板）
+pandas>=2.2
+numpy>=1.26
+duckdb>=1.0
+plotly>=5.20
+streamlit>=1.35
+python-dotenv>=1.0
+
+# AI 辅助模块（可选；未安装或未配置 Key 时自动降级为规则引擎）
+openai>=1.30
+
+# 测试
+pytest>=8.0

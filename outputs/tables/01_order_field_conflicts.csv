@@ -1,0 +1,15 @@
+column,orders_with_multiple_values,conflict_rate
+order date (DateOrders),0,0.0
+shipping date (DateOrders),0,0.0
+Shipping Mode,0,0.0
+Days for shipping (real),0,0.0
+Days for shipment (scheduled),0,0.0
+Delivery Status,0,0.0
+Order Status,0,0.0
+Market,0,0.0
+Order Region,0,0.0
+Order Country,0,0.0
+Order State,0,0.0
+Customer Id,0,0.0
+Customer Segment,0,0.0
+Late_delivery_risk,0,0.0

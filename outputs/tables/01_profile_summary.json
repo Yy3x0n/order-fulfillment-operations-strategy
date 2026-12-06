@@ -1,0 +1,124 @@
+{
+  "rows": 180519,
+  "columns_after_drop": 42,
+  "columns_raw": 53,
+  "dropped_pii_columns": [
+    "Customer Email",
+    "Customer Password",
+    "Customer Fname",
+    "Customer Lname",
+    "Customer Street",
+    "Customer Zipcode",
+    "Order Zipcode",
+    "Latitude",
+    "Longitude"
+  ],
+  "fully_duplicated_rows": 0,
+  "unique_order_id": 65752,
+  "unique_order_item_id": 180519,
+  "unique_product_card_id": 118,
+  "unique_product_name": 118,
+  "unique_customer_id": 20652,
+  "rows_per_order_mean": 2.745,
+  "date_range": {
+    "order date (DateOrders)": {
+      "min": "2015-01-01 00:00:00",
+      "max": "2018-01-31 23:38:00",
+      "parse_failed": 0
+    },
+    "shipping date (DateOrders)": {
+      "min": "2015-01-03 00:00:00",
+      "max": "2018-02-06 22:14:00",
+      "parse_failed": 0
+    }
+  },
+  "columns_with_missing": 0,
+  "order_level_conflicts": [
+    {
+      "column": "order date (DateOrders)",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "shipping date (DateOrders)",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Shipping Mode",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Days for shipping (real)",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Days for shipment (scheduled)",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Delivery Status",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Order Status",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Market",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Order Region",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Order Country",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Order State",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Customer Id",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Customer Segment",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    },
+    {
+      "column": "Late_delivery_risk",
+      "orders_with_multiple_values": 0,
+      "conflict_rate": 0.0
+    }
+  ],
+  "late_risk_vs_days_agreement": 0.974906,
+  "delivery_status_vs_days_agreement": 0.956579,
+  "order_lines_total": 180519,
+  "max_lines_in_one_order": 5,
+  "money_semantics": {
+    "sales_equals_item_total_rate": 0.055550939236313074,
+    "sum_sales_equals_sales_per_customer_rate": 0.01730745832826378,
+    "Order Profit Per Order_constant_within_order_rate": 0.3018919576590826,
+    "Benefit per order_constant_within_order_rate": 0.3018919576590826,
+    "profit_per_order_equals_sum_ratio_median_absdiff": 66.14777020255495
+  },
+  "dict_rows": 52,
+  "dict_columns": [
+    "FIELDS",
+    "DESCRIPTION"
+  ]
+}

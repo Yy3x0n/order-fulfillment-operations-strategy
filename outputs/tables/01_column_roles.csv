@@ -1,0 +1,43 @@
+column,dtype,role,missing_rate
+Type,str,文本/分类,0.0
+Days for shipping (real),int64,数值,0.0
+Days for shipment (scheduled),int64,数值,0.0
+Benefit per order,float64,数值,0.0
+Sales per customer,float64,数值,0.0
+Delivery Status,str,文本/分类,0.0
+Late_delivery_risk,int64,数值,0.0
+Category Id,int64,数值,0.0
+Category Name,str,文本/分类,0.0
+Customer City,str,文本/分类,0.0
+Customer Country,str,文本/分类,0.0
+Customer Id,int64,数值,0.0
+Customer Segment,str,文本/分类,0.0
+Customer State,str,文本/分类,0.0
+Department Id,int64,数值,0.0
+Department Name,str,文本/分类,0.0
+Market,str,文本/分类,0.0
+Order City,str,文本/分类,0.0
+Order Country,str,文本/分类,0.0
+Order Customer Id,int64,数值,0.0
+order date (DateOrders),datetime64[us],时间,0.0
+Order Id,int64,数值,0.0
+Order Item Cardprod Id,int64,数值,0.0
+Order Item Discount,float64,数值,0.0
+Order Item Discount Rate,float64,数值,0.0
+Order Item Id,int64,数值,0.0
+Order Item Product Price,float64,数值,0.0
+Order Item Profit Ratio,float64,数值,0.0
+Order Item Quantity,int64,数值,0.0
+Sales,float64,数值,0.0
+Order Item Total,float64,数值,0.0
+Order Profit Per Order,float64,数值,0.0
+Order Region,str,文本/分类,0.0
+Order State,str,文本/分类,0.0
+Order Status,str,文本/分类,0.0
+Product Card Id,int64,数值,0.0
+Product Category Id,int64,数值,0.0
+Product Name,str,文本/分类,0.0
+Product Price,float64,数值,0.0
+Product Status,int64,数值,0.0
+shipping date (DateOrders),datetime64[us],时间,0.0
+Shipping Mode,str,文本/分类,0.0

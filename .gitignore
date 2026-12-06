@@ -1,0 +1,34 @@
+# ---------- 数据（原始数据与清洗结果含个人信息，禁止提交）----------
+data/raw/
+data/processed/
+# 任何位置出现的原始数据副本都不入库
+DataCoSupplyChainDataset.csv
+DescriptionDataCoSupplyChain.csv
+tokenized_access_logs.csv
+
+# ---------- 本地数据库 ----------
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------- 密钥与环境变量 ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Python ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- 系统与编辑器 ----------
+.DS_Store
+.idea/
+.vscode/
+*.swp
